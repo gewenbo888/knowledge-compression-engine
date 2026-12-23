@@ -102,6 +102,60 @@ export default function PlatformPage() {
           </div>
         </div>
       </section>
+
+      <section className="max-w-5xl mx-auto px-4 md:px-8 pb-16">
+        <div className="border border-[var(--rule)] bg-[var(--bg-alt)]/55 rounded-2xl p-6 md:p-8">
+          <div className="font-mono text-[10px] uppercase tracking-[0.26em] text-[var(--accent)] mb-2">
+            {lang === "zh" ? "SOVEREIGN BUILDER STACK · 现实主权数字军火库" : "SOVEREIGN BUILDER STACK · DIRECT ACCESS"}
+          </div>
+          <h3 className="font-display text-xl md:text-2xl mb-2 text-[var(--ink)]">
+            {lang === "zh"
+              ? "把整套理论压缩为即插即用的 AI 现金流与生产源码"
+              : "Turn this knowledge framework into working AI revenue & production kits"}
+          </h3>
+          <p className="text-sm text-[var(--ink-soft)] leading-relaxed mb-5 max-w-3xl">
+            {lang === "zh"
+              ? "多数独立开发者每月白白消耗 40 小时与 $240+ 订阅叠加成本。经过 100 次线上实测，79 款免登 x402 API 与 77 套生产源码全集打包仅 $59（单买 $1,663，立省 $1,604）；18 万字五卷本《现实主权》数字自贩机 ¥99 / $29 即时交付。"
+              : "Most solo builders lose $240/mo and 40 hours stitching SaaS subscriptions by hand. Verified across 100 tests, all 79 live x402 APIs and 77 production kits unlock for $59 (vs $1,663 individually—save $1,604), alongside the Reality Sovereignty digital treatise (¥99 / $29)."}
+          </p>
+          <div className="grid sm:grid-cols-2 gap-3 mb-4">
+            <a
+              href="https://psyverse.fun/pay?src=knowledge-compression-engine"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block rounded-xl border border-[var(--rule)] bg-[var(--bg)] p-4 hover:border-[var(--accent)] transition-colors"
+            >
+              <div className="font-mono text-[10px] uppercase tracking-wider text-[var(--ink-soft)]">
+                {lang === "zh" ? "旗舰著作 · ¥99 / $29" : "FLAGSHIP TREATISE · $29 / ¥99"}
+              </div>
+              <div className="text-sm md:text-base font-semibold mt-1 text-[var(--ink)]">
+                {lang === "zh" ? "《现实主权》五卷本数字自贩机 →" : "Reality Sovereignty Digital Edition →"}
+              </div>
+            </a>
+            <a
+              href="https://sovereign-ai.psyverse.fun/?src=knowledge-compression-engine"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block rounded-xl border border-[var(--rule)] bg-[var(--bg)] p-4 hover:border-[var(--accent)] transition-colors"
+            >
+              <div className="font-mono text-[10px] uppercase tracking-wider text-[var(--ink-soft)]">
+                {lang === "zh" ? "生产源码合辑 · $59 对比 $1,663" : "PRODUCTION BUNDLE · $59 VS $1,663"}
+              </div>
+              <div className="text-sm md:text-base font-semibold mt-1 text-[var(--ink)]">
+                {lang === "zh" ? "Sovereign AI Hub（79 工具 · 77 源码包）→" : "Sovereign AI Hub (79 Tools · 77 Kits) →"}
+              </div>
+            </a>
+          </div>
+          <div className="flex flex-wrap gap-5 font-mono text-xs text-[var(--ink-soft)]">
+            <a href="https://ai-for-money.psyverse.fun/?src=knowledge-compression-engine" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-[var(--ink)]">
+              {lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}
+            </a>
+            <a href="https://psyverse.fun/payment?src=knowledge-compression-engine" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-[var(--ink)]">
+              {lang === "zh" ? "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" : "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗"}
+            </a>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
